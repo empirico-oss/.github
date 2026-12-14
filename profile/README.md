@@ -1,5 +1,3 @@
 # Empirico
 
-Empirico is a clinical-stage biotechnology company that discovers and develops novel medicines.
-
-**Learn more:** [www.empiri.co](https://www.empiri.co/)
+[Empirico](https://www.empiri.co/) is a clinical-stage biotechnology company that combines human genetics-driven target discovery with siRNA medicines.
